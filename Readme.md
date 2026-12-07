@@ -145,8 +145,7 @@ The report is designed as a single-page monitoring dashboard with a dark theme.
 
 ### Full Dashboard
 
-<!-- SCREENSHOT PLACEMENT 01: Save the complete Power BI report screenshot as Screenshots/01-dashboard-overview.png -->
-![Credit Card Fraud Risk Analysis Dashboard](Screenshots/01-dashboard-overview.png)
+![Full Power BI dashboard showing KPI cards, transaction charts, and filter panel](./image.png)
 
 *Figure 1: Full-page view of the Credit Card Fraud Risk Analysis dashboard.*
 
@@ -158,36 +157,13 @@ The top section of the report contains five KPI cards. Add a separate, close-up 
 
 | KPI | What it communicates | Screenshot |
 |---|---|---|
-| Fraud Rate % | Fraud rate measure displayed in the report. | `Screenshots/02-kpi-fraud-rate.png` |
-| Fraudulent Transaction | Fraudulent transaction count measure displayed in the report. | `Screenshots/03-kpi-fraudulent-transactions.png` |
-| Critical Risk Transaction | Count measure for transactions classified as Critical risk. | `Screenshots/04-kpi-critical-risk.png` |
-| Fraudulent Transaction Amount | Fraudulent transaction amount measure displayed in the report. | `Screenshots/05-kpi-fraudulent-amount.png` |
-| Top Fraud Type Final | Displays the top fraud type identified by the report measure. | `Screenshots/06-kpi-top-fraud-type.png` |
+| Fraud Rate % | Fraud rate measure displayed in the report. | ![Fraud rate KPI card](./image-1.png) |
+| Fraudulent Transaction | Fraudulent transaction count measure displayed in the report. | ![Fraudulent transaction KPI card](./image-4.png) |
+| Critical Risk Transaction | Count measure for transactions classified as Critical risk. | ![Critical risk transaction KPI card](./image-5.png) |
+| Fraudulent Transaction Amount | Fraudulent transaction amount measure displayed in the report. | ![Fraudulent transaction amount KPI card](./image-6.png) |
+| Top Fraud Type Final | Displays the top fraud type identified by the report measure. | ![Top fraud type KPI card](./image-7.png) |
 
-<!-- SCREENSHOT PLACEMENT 02 -->
-### KPI 1 – Fraud Rate %
 
-![Fraud Rate KPI](Screenshots/02-kpi-fraud-rate.png)
-
-<!-- SCREENSHOT PLACEMENT 03 -->
-### KPI 2 – Fraudulent Transaction
-
-![Fraudulent Transaction KPI](Screenshots/03-kpi-fraudulent-transactions.png)
-
-<!-- SCREENSHOT PLACEMENT 04 -->
-### KPI 3 – Critical Risk Transaction
-
-![Critical Risk Transaction KPI](Screenshots/04-kpi-critical-risk.png)
-
-<!-- SCREENSHOT PLACEMENT 05 -->
-### KPI 4 – Fraudulent Transaction Amount
-
-![Fraudulent Transaction Amount KPI](Screenshots/05-kpi-fraudulent-amount.png)
-
-<!-- SCREENSHOT PLACEMENT 06 -->
-### KPI 5 – Top Fraud Type Final
-
-![Top Fraud Type KPI](Screenshots/06-kpi-top-fraud-type.png)
 
 ---
 
@@ -206,9 +182,7 @@ The report includes four main analytical visuals.
 
 **Purpose:** Compares transaction amount across fraud types, with transaction categories represented as stacked segments.
 
-<!-- SCREENSHOT PLACEMENT 07 -->
-![Transaction Amount by Fraud Type and Category](Screenshots/07-transaction-amount-by-fraud-type.png)
-
+![Transaction amount by fraud type and transaction category chart](./image-9.png)
 ### 2. Sum of Transaction Amount by Fraud Risk
 
 **Visual:** Doughnut chart
@@ -219,8 +193,7 @@ The report includes four main analytical visuals.
 
 **Purpose:** Shows how the total transaction amount is distributed across the risk categories.
 
-<!-- SCREENSHOT PLACEMENT 08 -->
-![Transaction Amount by Fraud Risk](Screenshots/08-transaction-amount-by-risk.png)
+![Transaction amount by fraud risk doughnut chart](./image-10.png)
 
 ### 3. Fraudulent Transactions by State
 
@@ -232,8 +205,7 @@ The report includes four main analytical visuals.
 
 **Purpose:** Compares the number of transactions marked as fraudulent across states.
 
-<!-- SCREENSHOT PLACEMENT 09 -->
-![Fraudulent Transactions by State](Screenshots/09-fraudulent-transactions-by-state.png)
+![Fraudulent transactions by state chart](./image-11.png)
 
 ### 4. Fraudulent Transactions by Month
 
@@ -245,8 +217,7 @@ The report includes four main analytical visuals.
 
 **Purpose:** Displays the monthly trend in fraudulent transaction counts.
 
-<!-- SCREENSHOT PLACEMENT 10 -->
-![Monthly Fraudulent Transaction Trend](Screenshots/10-monthly-fraudulent-transaction-trend.png)
+![Monthly fraudulent transaction trend chart](./image-12.png)
 
 ---
 
@@ -256,29 +227,25 @@ The left-side filter panel contains three dropdown slicers. Add one screenshot f
 
 ### Filter panel overview
 
-<!-- SCREENSHOT PLACEMENT 11 -->
-![Dashboard Filter Panel](Screenshots/11-filter-panel.png)
+![Dashboard filter panel](./image-14.png)
 
 ### 1. Fraud Type
 
 Filters the report by the selected fraud type.
 
-<!-- SCREENSHOT PLACEMENT 12 -->
-![Fraud Type Filter](Screenshots/12-filter-fraud-type.png)
+![Fraud type filter](./image-15.png)
 
 ### 2. State
 
 Filters the report by the selected state or multiple states.
 
-<!-- SCREENSHOT PLACEMENT 13 -->
-![State Filter](Screenshots/13-filter-state.png)
+![State filter](./image-16.png)
 
 ### 3. Merchant Name
 
 Filters the report by the selected merchant.
 
-<!-- SCREENSHOT PLACEMENT 14 -->
-![Merchant Name Filter](Screenshots/14-filter-merchant-name.png)
+![Merchant name filter](./image-17.png)
 
 > **Interaction:** Selecting a slicer value filters the connected dashboard visuals, allowing users to explore the report for a particular fraud type, state, or merchant.
 
@@ -318,22 +285,27 @@ credit-card-fraud-risk-analysis-dashboard/
 │
 ├── credit card fraud analyst report.pbix
 │
-└── Screenshots/
-    ├── 01-dashboard-overview.png
-    ├── 02-kpi-fraud-rate.png
-    ├── 03-kpi-fraudulent-transactions.png
-    ├── 04-kpi-critical-risk.png
-    ├── 05-kpi-fraudulent-amount.png
-    ├── 06-kpi-top-fraud-type.png
-    ├── 07-transaction-amount-by-fraud-type.png
-    ├── 08-transaction-amount-by-risk.png
-    ├── 09-fraudulent-transactions-by-state.png
-    ├── 10-monthly-fraudulent-transaction-trend.png
-    ├── 11-filter-panel.png
-    ├── 12-filter-fraud-type.png
-    ├── 13-filter-state.png
-    └── 14-filter-merchant-name.png
+├── image.png
+├── image-1.png
+├── image-2.png
+├── image-3.png
+├── image-4.png
+├── image-5.png
+├── image-6.png
+├── image-7.png
+├── image-8.png
+├── image-9.png
+├── image-10.png
+├── image-11.png
+├── image-12.png
+├── image-13.png
+├── image-14.png
+├── image-15.png
+├── image-16.png
+└── image-17.png
 ```
+
+Dashboard images are stored in the repository root and linked directly from this README.
 
 ## Limitations and Notes
 
